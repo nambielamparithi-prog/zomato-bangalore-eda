@@ -16,7 +16,7 @@ Clean the raw Zomato restaurant data and analyze which factors (location, cuisin
 ## Dataset
 - Source: Zomato Bangalore Restaurants dataset on Kaggle https://www.kaggle.com/datasets/himanshupoddar/zomato-bangalore-restaurants
 - Columns used: name, online_order, book_table, rate, votes, location, rest_type, cuisines, approx_cost (for two people)
-- Rows after cleaning: (34524, 10)
+- Rows after cleaning: 12,121 rows and 13 columns
 
 ## Tools
 Python, pandas, NumPy, Matplotlib, Seaborn, Google Colab
@@ -39,10 +39,10 @@ Python, pandas, NumPy, Matplotlib, Seaborn, Google Colab
 - `rating_category`: Poor, Average, Good, Excellent
 
 ## Key Insights
-1. **Location:** BTM  has the most restaurants (1,200), followed by Whitefield (950). Restaurant activity is concentrated in a few hubs.
-2. **Cuisine:** North Indian  is the most common main cuisine (4,000 restaurants), well ahead of Chinese and cafe.
-3. **Ratings:** Most rated restaurants score between about 3.5 and 4.2, so ratings are generally favorable.
-4. **Table booking:** Restaurants with table booking have a clearly higher median rating (about 4.2) than those without (about 3.7). Online ordering shows only a small difference.
+1. **Location:** Whitefield has the most restaurants (820), followed by BTM (700). Restaurant activity is concentrated in a few hubs.
+2. **Cuisine:** North Indian  is the most common main cuisine (4,000 restaurants), well ahead of South Indian and Briyani.
+3. **Ratings:** Most rated restaurants score between about 4.0 and 4.5+, so ratings are generally favorable.
+4. **Table booking:** Restaurants with table booking have a clearly higher median rating (about 4.1) than those without (about 3.7). Online ordering shows only a small difference.
 5. **Cost:** Cost and rating have a moderate positive correlation (0.40). Expensive restaurants tend to rate higher, but many low-cost places also score well.
 6. **Best-rated areas:** Lavelle Road (4.17), St. Marks Road (4.08) and Koramangala 5th Block (4.07) have the highest average ratings among areas with 50 or more restaurants.
 
@@ -68,7 +68,7 @@ Python, pandas, NumPy, Matplotlib, Seaborn, Google Colab
 - Price alone does not guarantee a good rating, so quality and consistency matter more than a premium price.
 
 ## Limitations
-- About 14.7% of restaurants have no rating (mostly new listings), so rating insights cover only rated restaurants.
+- About 25.6% of restaurants have no rating (mostly new listings), so rating insights cover only rated restaurants.
 - The dataset is a snapshot from Kaggle and may not reflect current ratings or prices.
 
 ## Repository Contents
